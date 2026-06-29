@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skyline Academy | Resources</title>
+    <link rel="stylesheet" href="./src/css/index.css" />
+    <link rel="stylesheet" href="./src/css/resources.css" />
+  </head>
+  <body>
+    <div class="mobile-overlay"></div>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <div class="brand-mark">SA</div>
+          <div>
+            <p class="brand-title">Skyline</p>
+            <p class="brand-sub">Academy</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="courses.html">Courses</a>
+          <a class="nav-link" href="assistant.html">AI Assistant</a>
+          <a class="nav-link" href="textbooks.html">Textbooks</a>
+          <a class="nav-link active" href="resources.html">Resources</a>
+        </nav>
+      </aside>
+      <main class="main">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button class="menu-toggle" aria-label="Open menu">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+            </button>
+            <div>
+              <p class="greeting" id="greeting">Hello learner 👋</p>
+              <p class="greeting-sub">welcome back.</p>
+            </div>
+          </div>
+          <div class="topbar-actions">
+            <input type="search" placeholder="Search courses, tasks, resources" />
+            <div class="status">All changes saved</div>
+            <button class="outline" id="logoutBtn">Log out</button>
+            <div class="avatar" id="avatar">S</div>
+          </div>
+        </header>
+        <section class="card">
+          <div class="page-header">
+            <h1>Past GCE Questions & Workbooks</h1>
+            <p class="muted">Daily practice materials and softcopies assigned as tasks.</p>
+          </div>
+          <div class="resource-grid" id="resourceGrid"></div>
+        </section>
+      </main>
+    </div>
+    <script src="./src/js/common.js"></script>
+    <script src="./src/js/resources.js"></script>
+  </body>
+</html>

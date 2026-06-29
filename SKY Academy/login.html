@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skyline Academy | Login</title>
+    <link rel="stylesheet" href="./src/css/index.css" />
+    <link rel="stylesheet" href="./src/css/login.css" />
+  </head>
+  <body class="auth-page">
+    <main class="auth-page-shell">
+      <div class="auth-card">
+        <div class="auth-header">
+          <div class="brand-mark">SA</div>
+          <div>
+            <p class="brand-title">Skyline</p>
+            <p class="brand-sub">Academy</p>
+          </div>
+        </div>
+        <div class="auth-tabs">
+          <button class="tab active" data-tab="login">Login</button>
+          <button class="tab" data-tab="register">Register</button>
+        </div>
+        <form class="auth-form" id="loginForm">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Enter your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@email.com" required />
+          </label>
+          <label>
+            Role
+            <select name="role">
+              <option>Student</option>
+              <option>Parent</option>
+              <option>Teacher</option>
+            </select>
+          </label>
+          <button type="submit" class="primary">Enter Skyline Academy</button>
+          <button type="button" class="link" data-tab-link="register">
+            Don't have an account? create one
+          </button>
+        </form>
+        <form class="auth-form hidden" id="registerForm">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Enter your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@email.com" required />
+          </label>
+          <label>
+            Password
+            <input type="password" name="password" placeholder="Create a password" required />
+          </label>
+          <button type="submit" class="primary">Create account</button>
+          <button type="button" class="link" data-tab-link="login">Back to login</button>
+        </form>
+      </div>
+    </main>
+    <script src="./src/js/login.js"></script>
+  </body>
+</html>

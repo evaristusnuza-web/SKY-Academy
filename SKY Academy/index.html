@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skyline Academy | Home</title>
+    <link rel="stylesheet" href="./src/css/index.css" />
+  </head>
+  <body>
+    <div class="mobile-overlay"></div>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <div class="brand-mark">SA</div>
+          <div>
+            <p class="brand-title">Skyline</p>
+            <p class="brand-sub">Academy</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <a class="nav-link active" href="index.html">Home</a>
+          <a class="nav-link" href="courses.html">Courses</a>
+          <a class="nav-link" href="assistant.html">AI Assistant</a>
+          <a class="nav-link" href="textbooks.html">Textbooks</a>
+          <a class="nav-link" href="resources.html">Resources</a>
+        </nav>
+        <div class="account-card">
+          <p class="label">Account</p>
+          <p class="account-name" id="accountName">Student</p>
+          <p class="account-email" id="accountEmail">student@skyline.academy</p>
+          <p class="account-role" id="accountRole">Student</p>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button class="menu-toggle" aria-label="Open menu">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+            </button>
+            <div>
+              <p class="greeting" id="greeting">Hello learner 👋</p>
+              <p class="greeting-sub">welcome back.</p>
+            </div>
+          </div>
+          <div class="topbar-actions">
+            <input type="search" placeholder="Search courses, tasks, resources" />
+            <div class="status">All changes saved</div>
+            <button class="outline" id="logoutBtn">Log out</button>
+            <div class="avatar" id="avatar">S</div>
+          </div>
+        </header>
+
+        <section class="grid">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <p class="label">Study progress</p>
+                <h2>Weekly momentum</h2>
+                <p class="muted">Complete daily tasks to grow your GCE readiness score.</p>
+              </div>
+              <div class="progress-ring" data-progress="65">
+                <svg viewBox="0 0 120 120">
+                  <circle cx="60" cy="60" r="48"></circle>
+                  <circle class="progress" cx="60" cy="60" r="48"></circle>
+                </svg>
+                <div class="progress-value">65%</div>
+              </div>
+            </div>
+            <div class="stats">
+              <div>
+                <p class="label">Active tasks</p>
+                <p class="stat">4</p>
+              </div>
+              <div>
+                <p class="label">Courses tracked</p>
+                <p class="stat">28</p>
+              </div>
+              <div>
+                <p class="label">Marketplace items</p>
+                <p class="stat">12</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="stack">
+            <div class="card highlight">
+              <p class="label">Task of the day</p>
+              <h3>Complete Mathematics past GCE paper 2</h3>
+              <p>Mathematics • 90 min • Due Today</p>
+            </div>
+            <div class="card">
+              <p class="label">Courses to focus on</p>
+              <div class="pill-row">
+                <span>Mathematics</span>
+                <span>Physics</span>
+                <span>French</span>
+                <span>Economics</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h3>Today's tasks</h3>
+          <p class="muted">Manage your daily study checklist and mark progress instantly.</p>
+          <div class="task-list">
+            <div class="task">
+              <div>
+                <h4>Complete Mathematics past GCE paper 2</h4>
+                <p>Mathematics • 90 min • Today</p>
+              </div>
+              <button class="outline">Mark done</button>
+            </div>
+            <div class="task">
+              <div>
+                <h4>Review Physics waves summary</h4>
+                <p>Physics • 45 min • Tomorrow</p>
+              </div>
+              <button class="outline">Mark done</button>
+            </div>
+            <div class="task">
+              <div>
+                <h4>Upload French vocabulary flashcards</h4>
+                <p>French • 30 min • 2 days</p>
+              </div>
+              <button class="outline">Mark done</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./src/js/common.js"></script>
+    <script src="./src/js/index.js"></script>
+  </body>
+</html>

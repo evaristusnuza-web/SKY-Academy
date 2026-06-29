@@ -1,0 +1,13 @@
+.auth-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #eef2ff, #e0f2fe, #d1fae5);
+}
+
+.auth-page-shell {
+  width: 100%;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
